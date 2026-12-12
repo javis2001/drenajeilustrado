@@ -1,0 +1,18 @@
+Usa estos archivos locales en la misma posición del original. Respeta el orden numérico del carrusel. Usa object-fit: contain para mostrar los títulos completos. Las imágenes son vistas previas ilustrativas. Conserva el diseño, los enlaces y los precios. No presentes a los modelos como clientes reales.
+
+/assets/anamnese_mockup_1782932824255-BlWhGrvR.webp → /assets/bono-03-anamnesis.webp
+/assets/certificate_new_1782938974864-D3kLt0K3.webp → /assets/bono-04-certificado.webp
+/assets/guarantee_seal_gold_rose_1782941358390-BvDJ_jJc.webp → /assets/garantia-7-dias.webp
+/assets/hero-150-protocolos.webp → /assets/principal.webp
+/assets/hero_product_bundle_new_1782938301128-CPt3_wwe.webp → /assets/paquete-horizontal.webp
+/assets/perfect_abdominal_poster_1782936402431-DF9WCnIH.webp → /assets/carrusel-05-abdominal.webp
+/assets/perfect_anatomy_poster_v2_1782939983517-Du-v2L5A.webp → /assets/bono-01-atlas.webp
+/assets/perfect_facial_poster_1782936339972-BERUu2tI.webp → /assets/carrusel-03-facial.webp
+/assets/perfect_fundamentos_poster_1782936388181-BXhJrZhf.webp → /assets/carrusel-06-fundamentos.webp
+/assets/perfect_membros_poster_1782936974628-CRtjYBnx.webp → /assets/carrusel-01-piernas.webp
+/assets/perfect_pos_operatoria_poster_1782936359509-CHBhkCdD.webp → /assets/carrusel-04-posoperatorio.webp
+/assets/pink_anatomy_poster_1782935891236-BHYMM4el.webp → /assets/carrusel-02-anatomia.webp
+/assets/professional_therapists_perfect_1782934749378-ClCsyxSc.webp → /assets/bono-02-profesionales.webp
+/assets/testimonial-amanda.webp → /assets/perfil-amanda.webp
+/assets/testimonial-mariana.webp → /assets/perfil-mariana.webp
+/assets/testimonial-roberto.webp → /assets/perfil-roberto.webp
