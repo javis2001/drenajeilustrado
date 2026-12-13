@@ -232,6 +232,7 @@ footer nav i{width:4px;height:4px;border-radius:50%;background:var(--rose-500)}
   window.pixelId = "6b172e8781aea4bde27e7fea";
   (function(){var s=document.createElement("script");s.src="https://cdn.utmify.com.br/scripts/pixel/pixel.js";s.async=true;s.defer=true;(document.head||document.documentElement).appendChild(s);})();
 </script>
+<script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
 </head>
 <body>
 
@@ -612,7 +613,7 @@ var CONFIG = {
     if (plan && plan.url) { a.href = withTracking(plan.url); }
     a.addEventListener("click", function(ev){
       if (!plan || !plan.url) { ev.preventDefault(); console.warn("Configura CONFIG.CHECKOUT_" + a.getAttribute("data-checkout").toUpperCase()); return; }
-      a.href = withTracking(plan.url);
+      a.href = withTracking(a.href || plan.url);
       if (window.fbq) { try { fbq('track','InitiateCheckout',{value: plan.value, currency:'USD'}); } catch(e){} }
     });
   });
